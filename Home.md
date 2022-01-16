@@ -13,4 +13,4 @@ At first this pixel-art-map was all pretty manual and poorly automated. [@Henriq
 
 ***
 
-This project's documentation is at: 
+This project's documentation is at: https://github.com/Eric-Mendes/unexpected-isaves/wiki/Documentation
